@@ -7,7 +7,7 @@ JWT authentication, password hashing, input validation, and rate limiting.
 
 | Feature | How it's implemented |
 |---|---|
-| Password hashing | `bcrypt` — passwords are never stored in plain text |
+| Password hashing | `bcrypt`: passwords are never stored in plain text |
 | JWT authentication | Tokens signed with a secret key, expire after 30 minutes |
 | Input validation | Pydantic models validate email format and password strength (min 8 chars, requires a digit and an uppercase letter) |
 | Rate limiting | `slowapi` — max 5 requests/minute on `/register` and `/login` to reduce brute-force risk |
